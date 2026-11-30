@@ -1,0 +1,27 @@
+Generator AUX measured average-model limit for 4.10 V source, MEZZ first
+.param voc=4.10 rpath=.15 rlim=.045 pload=6.366034
+.param rin=.080 ilim=.430 slew=.415e3 eta=.82
+Vcell pack 0 {voc}
+Rcell pack vbus {rpath}
+Bload vbus 0 I={pload/max(V(vbus),1)}
+Vpre target 0 PWL(0 0 5m 0 16m 4.55 180m 4.55)
+Vbranch vbus sa 0
+Bin sa pre I={max(0,min(ilim,(min(V(vbus),V(target))-V(pre))/rlim))}
+Cin pre 0 30u
+Lboost pre sw 12u
+Rind sw rect {rin}
+Dbody rect raw SBD
+.model SBD D(Is=0.6u N=1.05 Rs=.030 Cjo=120p)
+Vcmd cmd 0 PWL(0 0 25m 0 54.398m 12.2 180m 12.2)
+* Averaged ideal output loop plus precharge diode. No claim about switching spikes.
+Bboost 0 raw I={max(0,min(.145,(V(cmd)-V(raw))/.02))}
+Bconv pre 0 I={max(0,min(.145,(V(cmd)-V(raw))/.02))*V(raw)/eta/max(V(pre),1)}
+Craw raw 0 97u
+Rleak raw 0 6000
+.tran 2u 170m
+.meas tran peak_pack MIN i(Vcell)
+.meas tran min_vsys MIN v(vbus)
+.meas tran average_precharge AVG i(Vbranch) from=5m to=16m
+.meas tran peak_branch MAX i(Vbranch)
+.meas tran raw_ready WHEN V(raw)=11.7 RISE=1
+.end

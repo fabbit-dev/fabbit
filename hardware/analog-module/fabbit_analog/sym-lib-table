@@ -1,0 +1,29 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "Fabbit") (type "KiCad") (uri "${KIPRJMOD}/symbols/Fabbit.kicad_sym") (options "") (descr "Fabbit project symbols built from pin tables"))
+
+  (lib (name "GenSupply") (type "KiCad") (uri "${KIPRJMOD}/symbols/GenSupply.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenSupplyDual") (type "KiCad") (uri "${KIPRJMOD}/symbols/GenSupplyDual.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenLdoNegative") (type "KiCad") (uri "${KIPRJMOD}/symbols/GenLdoNegative.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenADG") (type "KiCad") (uri "${KIPRJMOD}/symbols/GenADG.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenCmp") (type "KiCad") (uri "${KIPRJMOD}/symbols/GenCmp.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenLDO") (type "KiCad") (uri "${KIPRJMOD}/symbols/GenLDO.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenAdgMonitor") (type "KiCad") (uri "${KIPRJMOD}/symbols/TLV9022DR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "GenAdgReset") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPS3808G01DBVT.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "AdcStart") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPS389001DSER.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "WitnessAxc") (type "KiCad") (uri "${KIPRJMOD}/symbols/SN74AXC2T45DCTR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "WitnessCmp") (type "KiCad") (uri "${KIPRJMOD}/symbols/TLV9031DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "WitnessOd") (type "KiCad") (uri "${KIPRJMOD}/symbols/SN74LVC1G38DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+)

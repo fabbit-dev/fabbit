@@ -8,4 +8,24 @@
   (lib (name "FabbitClocks") (type "KiCad") (uri "${KIPRJMOD}/symbols/MC306_Family.kicad_sym") (options "") (descr "Project-local symbol library"))
 
   (lib (name "Fabbit") (type "KiCad") (uri "${KIPRJMOD}/symbols/Fabbit.kicad_sym") (options "") (descr "Fabbit project symbols built from pin tables"))
+
+  (lib (name "FabbitGenAux") (type "KiCad") (uri "${KIPRJMOD}/symbols/LTC4368IMS-2.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "FabbitPP5VRef") (type "KiCad") (uri "${KIPRJMOD}/symbols/REF3425IDBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "FabbitPP5VCmp") (type "KiCad") (uri "${KIPRJMOD}/symbols/TLV9022DR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "FabbitPdNand") (type "KiCad") (uri "${KIPRJMOD}/symbols/SN74LVC1G38DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "FabbitP2Opto") (type "KiCad") (uri "${KIPRJMOD}/symbols/ACPL-064L-500E.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "FabbitP2Relay") (type "KiCad") (uri "${KIPRJMOD}/symbols/Omron_G6DN-1A-SL.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Fabbit_PD_EFuse") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPS259470LRPWR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Fabbit_MEZZ_EFuse") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPS259470ARPWR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Fabbit_AUX_EFuse") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPS259474LRPWR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Fabbit_Mezz_Readback") (type "KiCad") (uri "${KIPRJMOD}/symbols/TCA9536DGKR.kicad_sym") (options "") (descr "Project-local symbol library"))
 )

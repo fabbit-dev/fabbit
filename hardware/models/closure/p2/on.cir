@@ -1,0 +1,12 @@
+P2 ON counterexample: resistive loop and ideal opening
+Vexternal p2 0 {external}
+Rloop p2 outside {r_loop}
+Vctrl ctrl 0 PULSE(0 1 1u 1n 1n {turn_off} 1)
+Spath outside isn ctrl 0 cutout
+.model cutout SW(Ron=1m Roff=1G Vt=0.5 Vh=0)
+Rsense isn vout 20.2m
+Cout vout 0 {c_out} IC={initial}
+.tran 10n 25u 0 5n UIC
+.meas tran isn_min MIN v(isn) FROM=1u
+.meas tran vout_min MIN v(vout) FROM=1u
+.end

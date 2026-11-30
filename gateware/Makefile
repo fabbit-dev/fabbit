@@ -126,6 +126,12 @@ la_top_SRC := $(VIDEO) common/cdc/sync_bit.sv common/cdc/reset_sync.sv common/qs
 la_top_XDC := constraints/base.xdc constraints/clk25.xdc constraints/esp_bus.xdc \
               constraints/la.xdc constraints/hdmi.xdc constraints/vivado_profile.xdc
 
+KELVIN_AUDIO := common/cdc/sync_bit.sv common/uhsif_fpga_slave.sv \
+                common/audio/kelvin_i2s_tone.sv common/audio/kelvin_audio_endpoint.sv
+kelvin_rev_a_audio_SRC := $(KELVIN_AUDIO) common/cdc/reset_sync.sv profiles/kelvin_rev_a_audio.sv
+kelvin_rev_a_audio_XDC := constraints/clk25.xdc constraints/kelvin_rev_a_audio.xdc \
+                         constraints/kelvin_i2s_rev_a.xdc constraints/vivado_profile.xdc
+
 TARGETS := wiretest_p3 blink_a blink_b wiretest_hdmi hdmi_bars
 retro_top: | build
 	vivado -mode batch -nojournal -log build/retro-top-synth.log -source tools/build_retro.tcl
@@ -344,7 +350,7 @@ sim_la_ddr: | build
 	vvp -n build/tb_la_ddr.vvp
 
 sim_la_ddr_qspi: | build
-	iverilog -g2012 -s tb_la_profile -s glbl -Ptb_la_profile.Ddr=1 \
+	iverilog -g2012 -DFABBIT_USE_UNISIM_IDDR -s tb_la_profile -s glbl -Ptb_la_profile.Ddr=1 \
 	  -o build/tb_la_ddr_qspi.vvp common/qspi_slave.sv common/icap_ctrl.sv sim/xilinx_stubs.sv \
 	  common/profile_shell.sv $(LA_CORE) sim/tb_la_profile.sv \
 	  $(UNISIM)/unisims/IDDR.v $(UNISIM)/glbl.v > build/tb_la_ddr_qspi.log 2>&1
@@ -364,6 +370,60 @@ sim_cdc: | build
 	verilator --binary --timing -Wno-fatal -Wno-lint -Wno-style --top-module tb_cdc -Mdir build/tb_cdc \
 	  $(CDC) sim/tb_cdc.sv > build/tb_cdc.log 2>&1
 	build/tb_cdc/Vtb_cdc | grep -E '^(ok|FAIL|ВСЁ|ОШИБОК|TIMEOUT)'
+
+.PHONY: sim_scope_clock_watchdog
+sim_scope_clock_watchdog: | build
+	iverilog -g2012 -s tb_scope_clock_watchdog -o build/tb_scope_clock_watchdog.vvp \
+	  common/cdc/sync_bit.sv common/scope/scope_clock_watchdog.sv sim/tb_scope_clock_watchdog.sv
+	vvp build/tb_scope_clock_watchdog.vvp
+
+.PHONY: sim_scope_frame_align
+sim_scope_frame_align: | build
+	iverilog -g2012 -s tb_scope_frame_align -o build/tb_scope_frame_align.vvp \
+	  common/scope/scope_frame_align.sv sim/tb_scope_frame_align.sv
+	vvp build/tb_scope_frame_align.vvp
+
+.PHONY: sim_scope_receiver_guard
+sim_scope_receiver_guard: | build
+	iverilog -g2012 -s tb_scope_receiver_guard -o build/tb_scope_receiver_guard.vvp \
+	  common/cdc/sync_bit.sv common/scope/scope_clock_watchdog.sv \
+	  common/scope/scope_frame_align.sv common/scope/scope_receiver_guard.sv sim/tb_scope_receiver_guard.sv
+	vvp build/tb_scope_receiver_guard.vvp
+
+.PHONY: sim_scope_record_commit
+sim_scope_record_commit: | build
+	iverilog -g2012 -s tb_scope_record_commit -o build/tb_scope_record_commit.vvp \
+	  common/scope/scope_record_commit.sv sim/tb_scope_record_commit.sv
+	vvp build/tb_scope_record_commit.vvp
+
+.PHONY: sim_scope_capture_buffer
+sim_scope_capture_buffer: | build
+	iverilog -g2012 -s tb_scope_capture_buffer -o build/tb_scope_capture_buffer.vvp \
+	  common/cdc/sync_bit.sv common/cdc/reset_sync.sv common/mem/ram_sdp.sv profiles/retro/retro_mailbox.sv \
+	  common/scope/scope_record_commit.sv common/scope/scope_capture_buffer.sv sim/tb_scope_capture_buffer.sv
+	vvp build/tb_scope_capture_buffer.vvp
+
+.PHONY: sim_scope_capture
+sim_scope_capture: | build
+	iverilog -g2012 -s tb_scope_capture -o build/tb_scope_capture.vvp \
+	  common/cdc/sync_bit.sv common/cdc/reset_sync.sv common/mem/ram_sdp.sv profiles/retro/retro_mailbox.sv \
+	  common/scope/*.sv sim/tb_scope_capture.sv
+	vvp build/tb_scope_capture.vvp
+
+.PHONY: sim_scope_training_bridge
+sim_scope_training_bridge: | build
+	iverilog -g2012 -s tb_scope_training_bridge -o build/tb_scope_training_bridge.vvp \
+	  common/cdc/sync_bit.sv common/cdc/reset_sync.sv \
+	  common/scope/scope_training_bridge.sv common/scope/scope_frame_align.sv sim/tb_scope_training_bridge.sv
+	vvp build/tb_scope_training_bridge.vvp
+
+
+.PHONY: sim_scope_eye_scan
+sim_scope_eye_scan: | build
+	iverilog -g2012 -s tb_scope_eye_scan -o build/tb_scope_eye_scan.vvp \
+	  common/cdc/sync_bit.sv common/cdc/reset_sync.sv \
+	  common/scope/scope_eye_scan.sv sim/tb_scope_eye_scan.sv
+	vvp build/tb_scope_eye_scan.vvp
 
 # Masked writes with physically grounded DQM: full-word backend, no console assumptions.
 sim_retro_mem_lanes: | build
@@ -547,6 +607,13 @@ sim_osd: | build
 	  sim/xilinx_stubs.sv $(VIDEO) common/cdc/sync_bit.sv common/mem/ram_sdp.sv common/qspi_slave.sv \
 	  sim/tb_osd.sv > build/tb_osd.log 2>&1
 	build/tb_osd/Vtb_osd | grep -E '^(ok|FAIL|ВСЁ|ОШИБОК|TIMEOUT|  )'
+
+.PHONY: sim_kelvin_audio
+sim_kelvin_audio: | build
+	iverilog -g2012 -s tb_kelvin_audio_endpoint -o build/tb_kelvin_audio $(KELVIN_AUDIO) sim/tb_kelvin_audio_endpoint.sv
+	vvp build/tb_kelvin_audio
+	iverilog -g2012 -s tb_kelvin_i2s_tone -o build/tb_kelvin_tone common/audio/kelvin_i2s_tone.sv sim/tb_kelvin_i2s_tone.sv
+	vvp build/tb_kelvin_tone
 
 clean:
 	rm -rf build

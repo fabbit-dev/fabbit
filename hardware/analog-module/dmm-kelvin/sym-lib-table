@@ -1,0 +1,29 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "Fabbit_Pickering117") (type "KiCad") (uri "${KIPRJMOD}/Pickering_117.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Fabbit_Pickering109") (type "KiCad") (uri "${KIPRJMOD}/Pickering_109.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Fast_OPA2392DR") (type "KiCad") (uri "${KIPRJMOD}/symbols/OPA2392DR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Fast_OPA392DBVR") (type "KiCad") (uri "${KIPRJMOD}/symbols/OPA392DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Fast_OPA387DBVR") (type "KiCad") (uri "${KIPRJMOD}/symbols/OPA387DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Fast_OPA2387DGKR") (type "KiCad") (uri "${KIPRJMOD}/symbols/OPA2387DGKR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Fast_TLV9022DR") (type "KiCad") (uri "${KIPRJMOD}/symbols/TLV9022DR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Fast_TLV9031DBVR") (type "KiCad") (uri "${KIPRJMOD}/symbols/TLV9031DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Hold_LTC") (type "KiCad") (uri "${KIPRJMOD}/symbols/LTC4376HDHD.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_Hold_Sup01") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPS3808G01DBVR.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_AXC") (type "KiCad") (uri "${KIPRJMOD}/symbols/SN74AXC4T774PW.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "Kelvin_CoilLatch") (type "KiCad") (uri "${KIPRJMOD}/symbols/SN74LVC1G74DCU.kicad_sym") (options "") (descr "Project-local symbol library"))
+
+  (lib (name "KelvinInhibitPFET") (type "KiCad") (uri "${KIPRJMOD}/symbols/CSD25310Q2.kicad_sym") (options "") (descr "Project-local symbol library"))
+)

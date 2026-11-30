@@ -1,0 +1,210 @@
+(footprint "Pickering_109-1-A-5L-2D_FabbitDerived"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pickering 109-1-A-5L/2D, Series 109 Package Type 1, P3.81mm. Dimensions: Pickering Series 109 Issue 1.8, p.5. Fabbit-derived drill and land.")
+	(tags "reed relay Micro-SIL SPST NO Pickering package type 1")
+	(property "Reference" "REF**"
+		(at 5.715 -2.9 0)
+		(layer "F.SilkS")
+		(uuid "31930059-0d32-4b08-a513-70864aea3e40")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Pickering_109-1-A-5L-2D_FabbitDerived"
+		(at 5.715 2.9 0)
+		(layer "F.Fab")
+		(uuid "79296f37-a262-4b8c-8e7b-6a6cfa98473d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af30aa27-882b-4fa8-91aa-dde8d7919eee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c42bd69-5051-4b2e-b938-6995d8163154")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.95 -1.03)
+		(end -1 -1.98)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0a3a3443-1f0f-43e5-82fc-37c9de676347")
+	)
+	(fp_line
+		(start -1.95 1.98)
+		(end -1.95 -1.03)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6dd60e4d-62ca-4274-ab56-dc71972f347c")
+	)
+	(fp_line
+		(start -1 -1.98)
+		(end 13.39 -1.98)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4b049154-92d3-4248-94c8-c4f7b2fb7e12")
+	)
+	(fp_line
+		(start 13.39 -1.98)
+		(end 13.39 1.98)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "44db4e9e-eef3-4745-8635-d0f1aa53eef6")
+	)
+	(fp_line
+		(start 13.39 1.98)
+		(end -1.95 1.98)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "137419bb-682a-4ae3-a4c7-3f4086e824f0")
+	)
+	(fp_circle
+		(center -0.98 -0.98)
+		(end -0.81 -0.98)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "0e628841-3151-4bd3-9ec2-bd52676cddeb")
+	)
+	(fp_rect
+		(start -2.15 -2.15)
+		(end 13.6 2.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1006133f-b56d-4fd0-b992-872b686cb4cf")
+	)
+	(fp_line
+		(start -1.835 -1.05)
+		(end -1.034999 -1.85)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "13ec04fb-d9e0-4a45-819b-dff1168a2159")
+	)
+	(fp_line
+		(start -1.835 1.85)
+		(end -1.835 -1.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ac5e045e-31e3-49e7-94ac-bf5c5808a8ef")
+	)
+	(fp_line
+		(start -1.034999 -1.85)
+		(end 13.265 -1.85)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "bd8ce1cf-37c8-42e3-9510-08195ee4fd43")
+	)
+	(fp_line
+		(start 13.265 -1.85)
+		(end 13.265 1.85)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4c6123e8-ab75-4948-a220-e1e1a77b58dd")
+	)
+	(fp_line
+		(start 13.265 1.85)
+		(end -1.835 1.85)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1d336202-a4ed-4f7a-88e4-59caee424b7a")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "86bee2a3-c3a3-4c5c-af72-1d79ec8d0b54")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "150793ad-f7d7-4dbe-b4ed-707194ed238f")
+	)
+	(pad "3" thru_hole circle
+		(at 7.62 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "850cb9be-5cde-4dbe-aede-6f7c6990b302")
+	)
+	(pad "4" thru_hole circle
+		(at 11.43 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "835f9e57-ea6e-452a-8702-db3fc1600eea")
+	)
+	(embedded_fonts no)
+)

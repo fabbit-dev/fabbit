@@ -1,0 +1,22 @@
+P2 -15 V settled before enable with a de-energized series relay
+* G5Q-1A4 initial contact insulation at 23 C is at least 1 Gohm.
+* Add leakage hypotheses for contamination and remaining internal paths.
+Vp2 p2 0 -15
+Rcontact p2 isolated_drain 1G
+Risolated isolated_drain 0 101k
+Roff isolated_drain y 1m
+* The near short assumes S2 could be on behind the open relay.
+Rx x 0 10.3k
+Rv vout 0 10.3k
+Rshx x a 10.1m
+Rshy a y 101.3
+Rshi vout isn 20.2m
+Ix x 0 1u
+Iy y 0 1u
+Ii isn 0 1u
+.control
+op
+print v(isolated_drain) v(x) v(a) v(y) v(vout) v(isn)
+quit
+.endc
+.end

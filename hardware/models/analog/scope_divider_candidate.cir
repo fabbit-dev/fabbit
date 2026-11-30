@@ -1,0 +1,90 @@
+Scope candidate: compensated attenuator and FDA gain recovery, small signal only.
+.include candidate-params.inc
+.include "THS4541.lib"
+.include "OPA695.lib"
+Vsrc vs 0 DC 0 AC 1 SIN(0 {vspan} 70meg)
+Rs vs sma {rsrc}
+Cconnector sma 0 {cport}
+Rupper sma tap {rt}
+Cupper sma tap {ct}
+Rlower tap 0 {rb}
+Ctrim tap 0 {cb}
+* Both poles of the range selector isolate the other, still populated divider.
+Copen_in sma unused_in {coff}
+Copen_out tap unused_out {coff}
+Runused_top unused_in unused_out {ru}
+Cunused_top unused_in unused_out {cu}
+Runused_bottom unused_out 0 {rlu}
+Cunused_bottom unused_out 0 {cbu}
+Cswitch tap 0 {cs}
+Rswitch tap guarded 15
+Rprotect guarded inp 270
+Cinput inp 0 {ci}
+Rinput inp 0 50G
+Bbuf bo 0 V=0.65+0.98*V(inp)
+Vpos ap 0 5
+Vneg an 0 -5
+Vbias bias 0 {vbias}
+Rselection bo bw 15
+Rgain bw sum {rsel}
+Rfeedback sum amp 499
+XAMP bias sum amp ap an OPA695
+Rload amp 0 100k
+Vfda fda 0 2.8
+Vcm cm 0 1.4706
+Rfdi amp fip 178
+Rfgi 0 fin 178
+Rfbn fn fip 402
+Rfbp fp fin 402
+XFDA fn fp cm fin fip 0 fda fda THS4541
+Rp fp pf 40.2
+Rn fn nf 40.2
+Rtp pf 0 53.6
+Rtn nf 0 53.6
+Rswp pf adcp 4.5
+Rswn nf adcn 4.5
+Rbleedp adcp 0 2.2k
+Rbleedn adcn 0 2.2k
+Cadcp adcp 0 7p
+Cadcn adcn 0 7p
+Cadcd adcp adcn 6p
+.csparam stop_v = {vspan}
+.csparam start_v = {-vspan}
+.csparam step_v = {vspan/8}
+.control
+set numdgt=9
+op
+print v(adcp) v(adcn)
+ac dec 140 10 500meg
+let gain=db(v(adcp)-v(adcn))
+let admittance=-i(vsrc)/v(sma)
+let cin_pf=imag(admittance)/(2*pi*frequency)*1e12
+let rin=1/real(admittance)
+meas ac input_c_pf find cin_pf at=1meg
+meas ac input_r_ohm find rin at=10
+meas ac base find gain at=10
+let delta=gain-base
+meas ac at70 find delta at=70meg
+meas ac bandwidth_hz when delta=-3 fall=1
+meas ac peak max delta from=10 to=71meg
+meas ac dip min delta from=10 to=70meg
+dc Vsrc $&start_v $&stop_v $&step_v
+let vd = v(adcp)-v(adcn)
+let vmid=(vd[0]+vd[16])/2
+let deviation=abs(vd-vmid-v(vs)*(vd[16]-vd[0])/(2*$&stop_v))
+let iout=(v(amp)-v(sum))/499+(v(amp)-v(fip))/178+v(amp)/100k
+meas dc amp_source_dc_a max iout
+meas dc amp_sink_dc_a min iout
+meas dc max_diff max vd
+meas dc min_diff min vd
+meas dc max_nonlin max deviation
+tran 0.18n 200n 100n 0.18n
+let vd=v(adcp)-v(adcn)
+let iout=(v(amp)-v(sum))/499+(v(amp)-v(fip))/178+v(amp)/100k
+meas tran amp_source_peak_a max iout from=100n to=200n
+meas tran amp_sink_peak_a min iout from=100n to=200n
+meas tran vmax max vd from=100n to=200n
+meas tran vmin min vd from=100n to=200n
+quit
+.endc
+.end
