@@ -297,6 +297,291 @@
   "cvpcb": {
     "equivalence_files": []
   },
+  "erc": {
+    "erc_exclusions": [
+      [
+        "ground_pin_not_ground|4051300|5651500|34756249-ffd5-4b8f-98ee-ff6dc3cc7bc6|00000000-0000-0000-0000-000000000000|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/8ae5701c-39f3-445d-9e7d-b0493ab26af8|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/8ae5701c-39f3-445d-9e7d-b0493ab26af8|",
+        "VSS is secondary-side reference on LAB_CROW_SRC; primary pin 4 uses GND. TI SLUSDV5B pin functions."
+      ],
+      [
+        "ground_pin_not_ground|4076700|5651500|8b422b0a-fb5b-4f38-8e2a-39a010e33235|00000000-0000-0000-0000-000000000000|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/8ae5701c-39f3-445d-9e7d-b0493ab26af8|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/8ae5701c-39f3-445d-9e7d-b0493ab26af8|",
+        "VSS is secondary-side reference on LAB_CROW_SRC; primary pin 4 uses GND. TI SLUSDV5B pin functions."
+      ],
+      [
+        "pin_to_pin|1168400|457200|96750569-9166-4260-adba-f902009776d2|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/f61f6466-9ddc-40af-bc8b-51d2c8af61b3|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/f61f6466-9ddc-40af-bc8b-51d2c8af61b3|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "I2C CS=high. SA0 to GND selects 0x6A; unused SDx is allowed on GND. ST DocID030071 Rev 3, pp. 20, 47."
+      ],
+      [
+        "pin_to_pin|1168400|482600|cd26058a-beed-4fd4-b95d-c56721820b58|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/f61f6466-9ddc-40af-bc8b-51d2c8af61b3|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/f61f6466-9ddc-40af-bc8b-51d2c8af61b3|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "I2C CS=high. SA0 to GND selects 0x6A; unused SDx is allowed on GND. ST DocID030071 Rev 3, pp. 20, 47."
+      ],
+      [
+        "pin_to_pin|482600|2070100|f9796be5-e897-4bc2-b1c5-7e8fd1651c01|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO2 to GND. Board design requires no output event on this pin."
+      ],
+      [
+        "pin_to_pin|482600|2095500|66440004-3d49-43e8-b9d2-61f52289d6c1|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO3 to GND. Board design requires no output event on this pin."
+      ],
+      [
+        "pin_to_pin|482600|2120900|199c4106-d613-4721-acb9-9ffcde84fe7f|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO4 to GND. Board design requires no output event on this pin. Board design requires BC1.2 and liquid detection disabled."
+      ],
+      [
+        "pin_to_pin|482600|2146300|bcde2319-5b66-43de-a4e6-18d5ab4a1a60|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO5 to GND. Board design requires no output event on this pin. Board design requires BC1.2 and liquid detection disabled."
+      ],
+      [
+        "pin_to_pin|482600|2171700|94d5248b-0eb1-414c-92ec-b8afec3e9a6d|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO6 to GND. Board design requires no output event on this pin."
+      ],
+      [
+        "pin_to_pin|482600|2197100|c96dfd52-db60-47b8-a9a7-828ef6a0142a|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO7 to GND. Board design requires no output event on this pin."
+      ],
+      [
+        "pin_to_pin|482600|2222500|dc39e614-f639-478a-a80b-7ee40abb3d96|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "TI TPS25751D (SLVSH93A), Table 5-1: tie unused GPIO11 to GND. Board design requires no output event on this pin."
+      ],
+      [
+        "pin_to_pin|5486400|2870200|f54fed24-014c-4edd-b0b2-929aecbdad32|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/96bd7a15-0d02-4b93-ad1c-c2601c3c3c57|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/96bd7a15-0d02-4b93-ad1c-c2601c3c3c57|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "DIR=0 and OE=0, so B6-B8 are inputs. Tie unused inputs low. TI SCES916A table 8-1."
+      ],
+      [
+        "pin_to_pin|5486400|2921000|1890f916-f34f-4513-b260-1f247ae9f409|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/96bd7a15-0d02-4b93-ad1c-c2601c3c3c57|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/96bd7a15-0d02-4b93-ad1c-c2601c3c3c57|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "DIR=0 and OE=0, so B6-B8 are inputs. Tie unused inputs low. TI SCES916A table 8-1."
+      ],
+      [
+        "pin_to_pin|5486400|2971800|bd889197-54bb-47a5-9e72-230c12e06e2d|87740924-e840-4268-8747-e6f491135c60|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/96bd7a15-0d02-4b93-ad1c-c2601c3c3c57|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/96bd7a15-0d02-4b93-ad1c-c2601c3c3c57|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/b3e42c29-23d7-4c16-b508-1203e9ff0795",
+        "DIR=0 and OE=0, so B6-B8 are inputs. Tie unused inputs low. TI SCES916A table 8-1."
+      ],
+      [
+        "pin_to_pin|584200|584200|654ebd55-5ad9-4848-a507-0d3217c9c210|7cbea1e3-6eb2-4a4a-a7a1-1b06d67b1296|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/837eeae3-b07e-47d4-940a-593b0563f406|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/837eeae3-b07e-47d4-940a-593b0563f406|/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9/837eeae3-b07e-47d4-940a-593b0563f406",
+        "Thermal exposed pad goes to solid GND plane as specified by Analog Devices MAX98357A/MAX98357B p. 15."
+      ]
+    ],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
   "libraries": {
     "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
@@ -328,18 +613,18 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.15,
-        "diff_pair_gap": 0.15,
+        "clearance": 0.3,
+        "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.135,
+        "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "USB_90R",
+        "name": "HV_30V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.135,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -385,18 +670,18 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.135,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "HV_30V",
+        "name": "USB_90R",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.135,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -579,16 +864,137 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Simulation",
+          "name": "${EXCLUDE_FROM_SIM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Position Files",
+          "name": "${EXCLUDE_FROM_POS_FILES}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
+      "sort_asc": true,
+      "sort_field": "Обозначение"
+    },
     "bus_aliases": {},
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 0,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
     "top_level_sheets": [
       {
         "filename": "fabbit_mainboard.kicad_sch",
         "name": "fabbit_mainboard",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
-    ]
+    ],
+    "used_designators": "",
+    "variants": []
   },
   "sheets": [],
   "text_variables": {},

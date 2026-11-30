@@ -3,18 +3,18 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "9c62ab38-49ad-4c41-a787-a9e39c3fb4e9")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "Fabbit mainboard")
 		(date "2026-11-04")
+		(rev "A draft")
 		(company "Fabbit")
-		(comment 1 "DRAFT, INCOMPLETE, DO NOT POWER")
-		(comment 2 "Sheets connect by global labels")
-		(comment 3 "No PCB synchronization")
+		(comment 1 "Engineering prototype. Review assembly options before power-up.")
+		(comment 2 "Functional rows: system, power, interfaces, controls, lab and protection.")
 	)
 	(lib_symbols)
 	(sheet
-		(at 127 106.68)
+		(at 177.8 81.28)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30,7 +30,7 @@
 		)
 		(uuid "17a4792a-64de-41d8-9549-6a6dfffe6888")
 		(property "Sheetname" "Mezzanine"
-			(at 127 105.968 0)
+			(at 177.8 80.5684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,7 +41,7 @@
 			)
 		)
 		(property "Sheetfile" "mezz.kicad_sch"
-			(at 127 119.975 0)
+			(at 177.8 94.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -152,7 +152,7 @@
 		)
 	)
 	(sheet
-		(at 127 81.28)
+		(at 228.6 55.88)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -168,7 +168,7 @@
 		)
 		(uuid "4c01d669-63f7-4316-89a7-a2ec9ca28634")
 		(property "Sheetname" "Power rails"
-			(at 127 80.5684 0)
+			(at 228.6 55.1684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -179,7 +179,7 @@
 			)
 		)
 		(property "Sheetfile" "power-rails.kicad_sch"
-			(at 127 94.5746 0)
+			(at 228.6 69.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -244,7 +244,7 @@
 		)
 	)
 	(sheet
-		(at 76.2 106.68)
+		(at 76.2 81.28)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -260,7 +260,7 @@
 		)
 		(uuid "6250da10-26ba-44e2-93e0-30b5fc29fec2")
 		(property "Sheetname" "LA port A"
-			(at 76.2 105.968 0)
+			(at 76.2 80.5684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -271,7 +271,7 @@
 			)
 		)
 		(property "Sheetfile" "la-a.kicad_sch"
-			(at 76.2 119.975 0)
+			(at 76.2 94.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -290,7 +290,7 @@
 		)
 	)
 	(sheet
-		(at 127 55.88)
+		(at 25.4 106.68)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -306,7 +306,7 @@
 		)
 		(uuid "645c5d14-6b72-41b0-8e01-62c5454da160")
 		(property "Sheetname" "Radio and storage"
-			(at 127 55.1684 0)
+			(at 25.4 105.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -317,7 +317,7 @@
 			)
 		)
 		(property "Sheetfile" "radio-storage.kicad_sch"
-			(at 127 69.1746 0)
+			(at 25.4 119.975 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -336,7 +336,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 55.88)
+		(at 76.2 106.68)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -352,7 +352,7 @@
 		)
 		(uuid "7139a54f-e90e-46c5-b0b5-686986047faa")
 		(property "Sheetname" "UI input"
-			(at 177.8 55.1684 0)
+			(at 76.2 105.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -363,7 +363,7 @@
 			)
 		)
 		(property "Sheetfile" "ui-input.kicad_sch"
-			(at 177.8 69.1746 0)
+			(at 76.2 119.975 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -382,7 +382,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 81.28)
+		(at 228.6 81.28)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -398,7 +398,7 @@
 		)
 		(uuid "8282ab2b-1bdb-4b79-a9ad-340c6513cdc1")
 		(property "Sheetname" "Video"
-			(at 177.8 80.5684 0)
+			(at 228.6 80.5684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -409,7 +409,7 @@
 			)
 		)
 		(property "Sheetfile" "video.kicad_sch"
-			(at 177.8 94.5746 0)
+			(at 228.6 94.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -428,7 +428,7 @@
 		)
 	)
 	(sheet
-		(at 76.2 55.88)
+		(at 177.8 30.48)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -444,7 +444,7 @@
 		)
 		(uuid "837eeae3-b07e-47d4-940a-593b0563f406")
 		(property "Sheetname" "Peripherals"
-			(at 76.2 55.1684 0)
+			(at 177.8 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -455,7 +455,7 @@
 			)
 		)
 		(property "Sheetfile" "periph.kicad_sch"
-			(at 76.2 69.1746 0)
+			(at 177.8 43.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -520,7 +520,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 106.68)
+		(at 127 81.28)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -536,7 +536,7 @@
 		)
 		(uuid "96bd7a15-0d02-4b93-ad1c-c2601c3c3c57")
 		(property "Sheetname" "LA port B and MIPI20"
-			(at 177.8 105.968 0)
+			(at 127 80.5684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -547,7 +547,7 @@
 			)
 		)
 		(property "Sheetfile" "la-b.kicad_sch"
-			(at 177.8 119.975 0)
+			(at 127 94.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -612,7 +612,7 @@
 		)
 	)
 	(sheet
-		(at 25.4 81.28)
+		(at 25.4 55.88)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -628,7 +628,7 @@
 		)
 		(uuid "b3e42c29-23d7-4c16-b508-1203e9ff0795")
 		(property "Sheetname" "USB-C PD"
-			(at 25.4 80.5684 0)
+			(at 25.4 55.1684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -639,7 +639,7 @@
 			)
 		)
 		(property "Sheetfile" "power-usb.kicad_sch"
-			(at 25.4 94.5746 0)
+			(at 25.4 69.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -704,7 +704,7 @@
 		)
 	)
 	(sheet
-		(at 177.8 30.48)
+		(at 127 55.88)
 		(size 38.1 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -720,7 +720,7 @@
 		)
 		(uuid "c19171ef-369b-4fc1-950f-184b190c36cd")
 		(property "Sheetname" "AON converter draft"
-			(at 177.8 29.7684 0)
+			(at 127 55.1684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -731,7 +731,7 @@
 			)
 		)
 		(property "Sheetfile" "power-aon.kicad_sch"
-			(at 177.8 43.7746 0)
+			(at 127 69.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -745,6 +745,144 @@
 			(project ""
 				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 55.88)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c56a3743-a8e8-40d6-84fd-c962d0ca583e")
+		(property "Sheetname" "Core converter draft"
+			(at 177.8 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-core.kicad_sch"
+			(at 177.8 69.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 55.88)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "da2a5af4-6cc8-4adc-9074-693c40976b56")
+		(property "Sheetname" "Charger and battery"
+			(at 76.2 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-charger.kicad_sch"
+			(at 76.2 69.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 81.28)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "db81ae3c-60fd-4517-8a3b-6f5aa341ce66")
+		(property "Sheetname" "FPGA module"
+			(at 25.4 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fpga.kicad_sch"
+			(at 25.4 94.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
+					(page "14")
 				)
 			)
 		)
@@ -764,8 +902,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "c56a3743-a8e8-40d6-84fd-c962d0ca583e")
-		(property "Sheetname" "Core converter draft"
+		(uuid "f61f6466-9ddc-40af-bc8b-51d2c8af61b3")
+		(property "Sheetname" "Sensors"
 			(at 127 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -776,146 +914,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-core.kicad_sch"
-			(at 127 43.7746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project ""
-				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
-					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 76.2 81.28)
-		(size 38.1 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "da2a5af4-6cc8-4adc-9074-693c40976b56")
-		(property "Sheetname" "Charger and battery"
-			(at 76.2 80.5684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power-charger.kicad_sch"
-			(at 76.2 94.5746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project ""
-				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
-					(page "11")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 25.4 106.68)
-		(size 38.1 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "db81ae3c-60fd-4517-8a3b-6f5aa341ce66")
-		(property "Sheetname" "FPGA module"
-			(at 25.4 105.968 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "fpga.kicad_sch"
-			(at 25.4 119.975 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project ""
-				(path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9"
-					(page "14")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 25.4 55.88)
-		(size 38.1 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f61f6466-9ddc-40af-bc8b-51d2c8af61b3")
-		(property "Sheetname" "Sensors"
-			(at 25.4 55.1684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Sheetfile" "system-sensors.kicad_sch"
-			(at 25.4 69.1746 0)
+			(at 127 43.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -932,6 +932,186 @@
 				)
 			)
 		)
+	)
+	(sheet
+		(at 228.6 132.08)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "0d1a5720-445b-452b-9f4a-1da304c9d87e")
+		(property "Sheetname" "ADC monitor" (at 228.6 131.3684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "adc-monitor.kicad_sch" (at 228.6 152.9846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "22"))))
+	)
+	(sheet
+		(at 228.6 30.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "d31e830f-52a2-4f01-86bc-437e58147b01")
+		(property "Sheetname" "Port B regulator" (at 228.6 29.7684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "port-b-regulator.kicad_sch" (at 228.6 51.3846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "23"))))
+	)
+	(sheet
+		(at 177.8 106.68)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "802ccaef-7f7e-4393-8af2-5cc81e7a18c7")
+		(property "Sheetname" "MEZZ preregulator" (at 177.8 105.9684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "mezz-preregulator.kicad_sch" (at 177.8 127.5846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "24"))))
+	)
+	(sheet
+		(at 127 106.68)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "627571a7-e3e0-41f2-8225-f4c7f45d0c45")
+		(property "Sheetname" "LA input protection" (at 127 105.9684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "la-input-protection.kicad_sch" (at 127 127.5846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "25"))))
+	)
+	(sheet
+		(at 228.6 106.68)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "0cce8a94-9d50-4905-bc13-1cc5182722aa")
+		(property "Sheetname" "LA comparator guards" (at 228.6 105.9684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "la-comparator-guards.kicad_sch" (at 228.6 127.5846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "26"))))
+	)
+	(sheet
+		(at 25.4 157.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "ebda03fe-cc3a-4567-ac78-30a50dc6aa53")
+		(property "Sheetname" "Generator AUX supply" (at 25.4 156.7684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "generator-aux.kicad_sch" (at 25.4 178.3846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "27"))))
+	)
+	(sheet
+		(at 76.2 157.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "b791ed7c-caee-4082-88f4-69e12454c499")
+		(property "Sheetname" "PP5V monitor" (at 76.2 156.7684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "pp5v-monitor.kicad_sch" (at 76.2 178.3846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "28"))))
+	)
+	(sheet
+		(at 127 157.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "7657c4df-e748-40a5-a6e0-5bacb8bed52a")
+		(property "Sheetname" "MEZZ power control" (at 127 156.7684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "mezz-power-control.kicad_sch" (at 127 178.3846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "29"))))
+	)
+	(sheet
+		(at 177.8 157.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "ef3f1446-823e-48fa-b1a0-59d2a0f80d37")
+		(property "Sheetname" "Power supervision" (at 177.8 156.7684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "power-supervision.kicad_sch" (at 177.8 178.3846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "30"))))
+	)
+	(sheet
+		(at 228.6 157.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "074024e2-1f2b-468c-8397-3beb6ca3e565")
+		(property "Sheetname" "PD Sink loss" (at 228.6 156.7684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "pd-sink-loss.kicad_sch" (at 228.6 178.3846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "31"))))
+	)
+	(sheet
+		(at 25.4 182.88)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "91984a62-5093-49b2-9831-531fa5a12721")
+		(property "Sheetname" "P2 isolation" (at 25.4 182.1684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "p2-isolation.kicad_sch" (at 25.4 203.7846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "32"))))
+	)
+	(sheet
+		(at 76.2 182.88)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "3dd34c98-310b-492d-abb8-76855dc7c3c6")
+		(property "Sheetname" "USB-C Sink admission" (at 76.2 182.1684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "usb-sink-admission.kicad_sch" (at 76.2 203.7846 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_mainboard" (path "/9c62ab38-49ad-4c41-a787-a9e39c3fb4e9" (page "33"))))
 	)
 	(sheet_instances
 		(path "/"
