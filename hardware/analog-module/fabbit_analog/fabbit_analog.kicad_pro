@@ -9,5 +9,21 @@
   "schematic": {
     "legacy_lib_dir": "",
     "page_layout_descr_file": ""
+  },
+  "erc": {
+    "erc_exclusions": [
+      [
+        "ground_pin_not_ground|1206500|1333500|c9247634-9ba3-42bc-8106-534f64ed8d11|00000000-0000-0000-0000-000000000000|/210920a1-b7c4-456c-bc91-5987c4ba92b7/33e4e4df-096b-4eeb-84d5-b0cb2496ef21|/210920a1-b7c4-456c-bc91-5987c4ba92b7/33e4e4df-096b-4eeb-84d5-b0cb2496ef21|",
+        "VSS is negative supply CH_BUF_VN, with separate GND. TI SCDS404B pin functions."
+      ],
+      [
+        "ground_pin_not_ground|4216400|1333500|88c2fa01-5aef-4150-b16d-230b474235e5|00000000-0000-0000-0000-000000000000|/210920a1-b7c4-456c-bc91-5987c4ba92b7/33e4e4df-096b-4eeb-84d5-b0cb2496ef21|/210920a1-b7c4-456c-bc91-5987c4ba92b7/33e4e4df-096b-4eeb-84d5-b0cb2496ef21|",
+        "VSS is negative supply CH_BUF_VN, with separate GND. TI SCDS404B pin functions."
+      ],
+      [
+        "ground_pin_not_ground|723900|2184400|d6bab1f9-2af0-418c-9daf-fa98073e0a59|00000000-0000-0000-0000-000000000000|/210920a1-b7c4-456c-bc91-5987c4ba92b7/d3d8db6e-918c-4ab9-bce7-b321c028f70c|/210920a1-b7c4-456c-bc91-5987c4ba92b7/d3d8db6e-918c-4ab9-bce7-b321c028f70c|",
+        "Analog Devices ADG5412F Rev. C, p. 13, Table 7: LFCSP pin 2 VSS and exposed pad have the lowest supply GEN_DRV_N9 (-9 V). Separate pin 3 GND is connected to GND. Native pin-to-net verified."
+      ]
+    ]
   }
 }

@@ -1,0 +1,132 @@
+{
+  "variant": "Scope_EVT",
+  "qualification": "experimental",
+  "release_allowed": false,
+  "experimental_firmware_define": "FABBIT_EXPERIMENTAL_SCOPE_EVT=1",
+  "source_project": "fabbit_analog.kicad_pro",
+  "source_schematic": "fabbit_analog.kicad_sch",
+  "scope_revision": "compensated-fixed-x10",
+  "preserve_other_populations": true,
+  "overrides": {
+    "R1301": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "22R 0.75W",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1302": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "402R",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1307": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R EVT DNP",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1322": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "100k",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1331": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R EVT DNP",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1335": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R EVT DNP",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1342": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "100k",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1351": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R EVT DNP",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1355": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R EVT DNP",
+      "sheet": "/Scope FDA and ADC isolation EVT/"
+    },
+    "R1401": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1402": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1403": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1404": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1405": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1406": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1407": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1420": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1427": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1440": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    },
+    "R1447": {
+      "populate": true,
+      "expected_base_dnp": true,
+      "assert_value": "0R DNP",
+      "sheet": "/Scope input buffers, EVT/"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Fabbit_Conn") (type "KiCad") (uri "${KIPRJMOD}/fabbit_conn.pretty") (options "") (descr "Manufacturer land patterns: connectors, power"))
+)

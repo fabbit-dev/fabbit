@@ -3,18 +3,65 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "210920a1-b7c4-456c-bc91-5987c4ba92b7")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "Fabbit analog module: schematic")
-		(date "2026-11-21")
+		(date "2026-11-23")
+		(rev "A draft")
 		(company "Fabbit")
-		(comment 1 "DRAFT, DO NOT POWER")
-		(comment 2 "Connector contract stage; analog circuitry incomplete")
+		(comment 1 "Engineering prototype. Review assembly options before power-up.")
+		(comment 2 "Scope uses the EVT population. Kelvin excitation uses the separate daughterboard.")
 	)
 	(lib_symbols)
 	(sheet
-		(at 25.4 30.48)
-		(size 38.1 12.7)
+		(at 201.93 30.48)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "03d53bb9-18ae-4ff8-aaac-cf6c45694338")
+		(property "Sheetname" "Generator DAC"
+			(at 201.93 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dac-core.kicad_sch"
+			(at 201.93 43.7746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 30.48)
+		(size 63.5 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -29,7 +76,7 @@
 		)
 		(uuid "0603e464-0086-441c-b9c3-7d58ccbf5eae")
 		(property "Sheetname" "Mainboard interface"
-			(at 25.4 29.7684 0)
+			(at 22.86 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40,7 +87,7 @@
 			)
 		)
 		(property "Sheetfile" "interface.kicad_sch"
-			(at 25.4 43.7746 0)
+			(at 22.86 43.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -59,8 +106,238 @@
 		)
 	)
 	(sheet
-		(at 100.33 30.48)
-		(size 38.1 12.7)
+		(at 112 55.88)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "205b1a3f-1536-4078-a94f-57b13a5c20c9")
+		(property "Sheetname" "Scope FDA and ADC isolation EVT"
+			(at 112 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "scope-fda.kicad_sch"
+			(at 112 69.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 112 132.08)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33e4e4df-096b-4eeb-84d5-b0cb2496ef21")
+		(property "Sheetname" "Scope input buffers, EVT"
+			(at 112 131.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "scope-front-buffer.kicad_sch"
+			(at 112 145.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 157.48)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4123d84b-982d-41de-bc6b-80f77ecd130a")
+		(property "Sheetname" "Analog signal relays"
+			(at 22.86 156.768 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "relays.kicad_sch"
+			(at 22.86 170.775 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 112 81.28)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4366cf41-292a-45b5-83b1-32f244240677")
+		(property "Sheetname" "Oscilloscope ADC"
+			(at 112 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "scope-adc.kicad_sch"
+			(at 112 94.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 112 106.68)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4afd8034-24e2-4a2c-bdf2-1f88320a9785")
+		(property "Sheetname" "Oscilloscope sample clock"
+			(at 112 105.968 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "scope-clock.kicad_sch"
+			(at 112 119.975 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 132.08)
+		(size 63.5 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -75,7 +352,7 @@
 		)
 		(uuid "58fee724-a74a-4bb4-9a07-e452c762aab8")
 		(property "Sheetname" "Relay bridge drivers"
-			(at 100.33 29.7684 0)
+			(at 22.86 131.368 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -86,7 +363,7 @@
 			)
 		)
 		(property "Sheetfile" "relay-drivers.kicad_sch"
-			(at 100.33 43.7746 0)
+			(at 22.86 145.375 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -105,8 +382,192 @@
 		)
 	)
 	(sheet
-		(at 100.33 60.96)
-		(size 38.1 12.7)
+		(at 201.93 132.08)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "76a1b51b-0912-49d2-9799-9616b0e28a78")
+		(property "Sheetname" "Multimeter voltage and high R"
+			(at 201.93 131.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dmm.kicad_sch"
+			(at 201.93 145.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 201.93 55.88)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "908dcc71-5c6e-412e-80b6-b0495f2d3775")
+		(property "Sheetname" "Generator reconstruction"
+			(at 201.93 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "generator-filter.kicad_sch"
+			(at 201.93 69.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 112 30.48)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a1f96bc9-e093-4240-86ac-4685e064c2ef")
+		(property "Sheetname" "Oscilloscope passive inputs"
+			(at 112 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "scope-inputs.kicad_sch"
+			(at 112 43.7746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 201.93 81.28)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c4034db5-b046-417f-b5b6-8b9f630455b9")
+		(property "Sheetname" "Generator SMA precheck and DAC interlock"
+			(at 201.93 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "generator-sma-precheck.kicad_sch"
+			(at 201.93 94.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 81.28)
+		(size 63.5 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -121,7 +582,7 @@
 		)
 		(uuid "cc9e02ad-c4ff-492e-9b39-f5224598f3a0")
 		(property "Sheetname" "Module power"
-			(at 100.33 60.2484 0)
+			(at 22.86 80.5684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -132,7 +593,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 100.33 74.2546 0)
+			(at 22.86 94.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -151,8 +612,54 @@
 		)
 	)
 	(sheet
-		(at 25.4 91.44)
-		(size 38.1 12.7)
+		(at 201.93 106.68)
+		(size 63.5 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d13caa39-8960-49db-baed-545846f572e9")
+		(property "Sheetname" "Generator output interface"
+			(at 201.93 105.968 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "generator-output-interface.kicad_sch"
+			(at 201.93 119.975 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/210920a1-b7c4-456c-bc91-5987c4ba92b7"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 106.68)
+		(size 63.5 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -167,7 +674,7 @@
 		)
 		(uuid "fa541c96-5a0e-487b-b5f2-6a9a318e49b4")
 		(property "Sheetname" "Relay control"
-			(at 25.4 90.7284 0)
+			(at 22.86 105.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -178,7 +685,7 @@
 			)
 		)
 		(property "Sheetfile" "relay-control.kicad_sch"
-			(at 25.4 104.735 0)
+			(at 22.86 119.975 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -197,8 +704,8 @@
 		)
 	)
 	(sheet
-		(at 25.4 60.96)
-		(size 38.1 12.7)
+		(at 22.86 55.88)
+		(size 63.5 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -213,7 +720,7 @@
 		)
 		(uuid "fcbae994-9ca7-4a51-9e85-0925d3a34b20")
 		(property "Sheetname" "Module control"
-			(at 25.4 60.2484 0)
+			(at 22.86 55.1684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -224,7 +731,7 @@
 			)
 		)
 		(property "Sheetfile" "control.kicad_sch"
-			(at 25.4 74.2546 0)
+			(at 22.86 69.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -241,6 +748,96 @@
 				)
 			)
 		)
+	)
+	(sheet
+		(at 111.76 154.94)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "fa2531fe-cafa-4f52-b6a0-8c4626948627")
+		(property "Sheetname" "Scope input and clock support" (at 111.76 154.2284 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "scope-support.kicad_sch" (at 111.76 175.8446 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_analog" (path "/210920a1-b7c4-456c-bc91-5987c4ba92b7" (page "18"))))
+	)
+	(sheet
+		(at 144.78 154.94)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "0eefc0f3-9398-4187-a552-a7e5d23a493e")
+		(property "Sheetname" "ADC startup" (at 144.78 154.2284 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "scope-startup.kicad_sch" (at 144.78 175.8446 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_analog" (path "/210920a1-b7c4-456c-bc91-5987c4ba92b7" (page "19"))))
+	)
+	(sheet
+		(at 22.86 175.26)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "e4d2f9fa-467d-445d-8c9b-af819b5c8ff0")
+		(property "Sheetname" "Generator +/-9 V" (at 22.86 174.5484 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "generator-power.kicad_sch" (at 22.86 196.1646 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_analog" (path "/210920a1-b7c4-456c-bc91-5987c4ba92b7" (page "20"))))
+	)
+	(sheet
+		(at 55.88 175.26)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "d3d8db6e-918c-4ab9-bce7-b321c028f70c")
+		(property "Sheetname" "Generator driver" (at 55.88 174.5484 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "generator-driver.kicad_sch" (at 55.88 196.1646 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_analog" (path "/210920a1-b7c4-456c-bc91-5987c4ba92b7" (page "21"))))
+	)
+	(sheet
+		(at 201.93 154.94)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "a9316106-f18e-4ecb-abf2-b9b47280f38b")
+		(property "Sheetname" "Generator switch supply" (at 201.93 154.2284 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "gen-adg-supply.kicad_sch" (at 201.93 175.8446 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_analog" (path "/210920a1-b7c4-456c-bc91-5987c4ba92b7" (page "22"))))
+	)
+	(sheet
+		(at 177.8 181.61)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0.0))
+		(uuid "2aa3099f-0ce4-4e02-9b07-f7d27ff3aa95")
+		(property "Sheetname" "Scope ADC feedback" (at 177.8 180.8984 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "scope-feedback.kicad_sch" (at 177.8 202.5146 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(instances (project "fabbit_analog" (path "/210920a1-b7c4-456c-bc91-5987c4ba92b7" (page "23"))))
 	)
 	(sheet_instances
 		(path "/"
