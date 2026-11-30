@@ -1,0 +1,24 @@
+P2 conditional OFF candidate: independent internal current sinks
+.param leakage={leakage} charge={charge} width={width}
+IleakX x 0 {{leakage}}
+IleakY y 0 {{leakage}}
+IleakISN isn 0 {{leakage}}
+RbleedX x 0 153.3
+Rshunt x a 10.1m
+Rrange a y {r_range}
+RbleedTPS vout 0 398.63
+Rsense vout isn 20.2m
+Cx x 0 4.7u
+Cy y 0 4.7u
+Cout vout 0 10u
+Cisn isn 0 2.2u
+Ix x 0 PULSE(0 {{charge/(width+1n)}} {x_at} 1n 1n {{width}} 1)
+Iy y 0 PULSE(0 {{charge/(width+1n)}} {y_at} 1n 1n {{width}} 1)
+It isn 0 PULSE(0 {{charge/(width+1n)}} 110u 1n 1n {{width}} 1)
+.tran 1u 320u 0 1u
+.meas tran x_min MIN v(x)
+.meas tran a_min MIN v(a)
+.meas tran y_min MIN v(y)
+.meas tran vout_min MIN v(vout)
+.meas tran isn_min MIN v(isn)
+.end

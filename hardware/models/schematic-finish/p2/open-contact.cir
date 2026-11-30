@@ -1,0 +1,37 @@
+P2 OFF budget with an independently opened K2
+.param coupling=100p leakage=1u localcap=100n edge=1u
+* High-to-low terminal transition gives the largest negative capacitive kick.
+Vp2 p2 0 PULSE(24.4 -24.4 1m {edge} {edge} 2m 6m)
+Ckx p2 x {coupling}
+Cky p2 y {coupling}
+Cki p2 isn {coupling}
+Rblx x 0 10.3k
+Rblv vout 0 10.3k
+Rshx x a 10.1m
+Rshy a y 101.3
+Rshi vout isn 20.2m
+Cout vout 0 10u
+* Parasitics of each local capacitor and its ground connection.
+Lx x lx 10n
+Rx lx cx 50m
+Cx cx 0 {localcap}
+Ly y ly 10n
+Ry ly cy 50m
+Cy cy 0 {localcap}
+Li isn li 10n
+Ri li ci 50m
+Ci ci 0 {localcap}
+Ix x 0 {leakage}
+Iy y 0 {leakage}
+Ii isn 0 {leakage}
+.options reltol=1e-5 abstol=1e-10
+.control
+tran 2n 1.03m 0.99m 2n
+meas tran min_x min v(x)
+meas tran min_a min v(a)
+meas tran min_y min v(y)
+meas tran min_vout min v(vout)
+meas tran min_isn min v(isn)
+quit
+.endc
+.end

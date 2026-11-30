@@ -1,0 +1,35 @@
+P2 preapplied -15 V with G6DN open and independent negative rail paths
+* Rcontact is initial datasheet insulation. Extra negative current budgets
+* cover assembly contamination, analog input current and other board paths.
+Vp2 p2 0 -15
+Rcontact p2 isolated 1G
+Risolated isolated 0 101k
+* Force S2 on behind contact. Check S1 both open and on.
+Rforce_s2 isolated y 1m
+Rshx x a 10.1m
+Rrange a y 101.3
+Rbleed_x x 0 10.3k
+Rbleed_vout vout 0 10.3k
+Rshout vout isn 20.2m
+Rs1 x isn 1T
+Ix x 0 5u
+Ia a 0 5u
+Iy y 0 5u
+Iisn isn 0 5u
+* INA228 Kelvin-sense pins. Include maximally adverse input leakage for each sense pin
+* as a separate hypothesis and test with the native passive filters.
+Rinp x ina_p 101
+Rinn a ina_n 101
+Rvbus x ina_bus 10100
+Iinp ina_p 0 2u
+Iinn ina_n 0 2u
+Ivbus ina_bus 0 2u
+.control
+op
+print v(x) v(a) v(y) v(vout) v(isn) v(ina_p) v(ina_n) v(ina_bus)
+alter Rs1 30m
+op
+print v(x) v(a) v(y) v(vout) v(isn) v(ina_p) v(ina_n) v(ina_bus)
+quit
+.endc
+.end

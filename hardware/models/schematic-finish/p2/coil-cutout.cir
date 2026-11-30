@@ -1,0 +1,23 @@
+P2 coil cutout with partially powered control forced on
+* CPC1117N held open before LAB_12V rises. 123 kOhm models roughly
+* 100 uA at 12.37 V, a qualification bound for hot accumulated leakage.
+* Then illuminate and open the CPC with the coil energized. The diode
+* must keep the two coil ends within a forward drop of one another.
+Vrail lab12 0 PWL(0 0 1m 0 1.5m 12.37 30m 12.37)
+Vopt enabled 0 PWL(0 0 5m 0 5.01m 5 20m 5 20.01m 0 30m 0)
+Scpc lab12 high enabled 0 NC_OPTO
+.model NC_OPTO SW(Ron=20 Roff=123k Vt=2.5 Vh=.1)
+Rcoil high inductive 1790
+Lcoil inductive low 0.5
+Rforced_q low 0 .25
+Dfly low high FLYBACK
+.model FLYBACK D(Is=4e-7 N=1.05 Rs=1 Cjo=40p Bv=30 Ibv=1m)
+Bcontact load_v 0 V=v(high)-v(low)
+Boptstress opt_v 0 V=v(lab12)-v(high)
+.tran 1u 30m
+.measure tran preapplied_max_a max i(Lcoil) from=1m to=4.9m
+.measure tran energized_a find i(Lcoil) at=19m
+.measure tran opening_opt_peak_v max v(opt_v) from=20m to=25m
+.measure tran opening_coil_min_v min v(load_v) from=20m to=25m
+.measure tran final_current_a find i(Lcoil) at=29m
+.end

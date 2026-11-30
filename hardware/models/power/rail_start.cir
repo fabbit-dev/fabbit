@@ -1,0 +1,45 @@
+Fabbit averaged cascaded rail startup and dropout
+* Tunable surrogates: control-loop poles and load currents are assumed.
+Vsys vsys 0 PWL(0 0 1m 0 6m 3.6 32m 3.6 32.1m 2.0 38m 2.0 38.1m 3.6 58m 3.6)
+Vcmd cmd 0 PWL(0 0 13m 0 13.001m 3.3 35m 3.3 35.001m 0 43m 0 43.001m 3.3)
+R304 vsys aon_en 196k
+R305 aon_en 0 102k
+Baond aon_d 0 V={V(aon_en)>1.07 ? 3.3 : 0}
+Raon aon_d aon 0.47
+Caon aon 0 22u
+Baonload aon 0 I={0.15*min(max(V(aon)/3.3,0),1)}
+* Error and regulation are lumped. Account for voltage loss in the load model.
+Baonpg aon_pg 0 V={V(aon)>2.6 ? 3.3 : 0}
+Bcore core_d 0 V={V(aon_pg)>2 ? 0.6*(1+105/100) : 0}
+Rcore core_d core 1
+Ccore core 0 22u
+Bcoreload core 0 I={.08*min(max(V(core)/1.2,0),1)}
+Brf rf_d 0 V={V(cmd)>2 && V(aon_pg)>2 ? 3.3 : 0}
+Rrf rf_d rf 1
+Crf rf 0 22u
+Bfpga fpga_d 0 V={V(cmd)>2 && V(aon_pg)>2 ? 5 : 0}
+Rfpga fpga_d fpga 1
+Cfpga fpga 0 47u
+Bpp pp_d 0 V={V(cmd)>2 && V(aon_pg)>2 && time>0.046 ? 5.2 : 0}
+Rpp pp_d pp 1
+Cpp pp 0 150u
+Bla la_d 0 V={V(cmd)>2 && V(aon_pg)>2 ? V(aon) : 0}
+Rla la_d la 1
+Cla la 0 10u
+Bm33 m33_d 0 V={V(cmd)>2 && V(aon_pg)>2 ? V(aon) : 0}
+Rm33 m33_d m33 1
+Cm33 m33 0 20u
+Vbat batsh 0 4.1
+Brtc rtc 0 V={min(3.,max(0.,V(batsh)-.15))}
+.tran 1u 58m
+.meas tran aon_rise WHEN v(aon)=2.6 RISE=1
+.meas tran core_rise WHEN v(core)=1.0 RISE=1
+.meas tran fpga_rise WHEN v(fpga)=4.75 RISE=1
+.meas tran pp_disconnected MAX v(pp) FROM=0 TO=43m
+.meas tran pp_rise WHEN v(pp)=4.95 RISE=1
+.meas tran core_brown FIND v(core) AT=37m
+.meas tran rf_brown FIND v(rf) AT=37m
+.meas tran la_brown FIND v(la) AT=37m
+.meas tran m33_brown FIND v(m33) AT=37m
+.meas tran rtc_brown FIND v(rtc) AT=37m
+.end

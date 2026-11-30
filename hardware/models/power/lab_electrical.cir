@@ -1,0 +1,44 @@
+Fabbit LAB modeled output, measurement and crowbar RC
+* TPS55289 averaged 15 V source and programmed current limit. Assumed:
+* Cout effective 44 uF; aggregate switch resistance 90 mOhm.
+.param vmax=15 imax=1.5 rs=.09
+.param r_gain_lower=100k
+Vcmd cmd 0 PWL(0 0 1m 0 2m 15 8m 15)
+Bcv 0 tps I={min(imax,max(0.,(V(cmd)-V(tps))/.025))}
+Cout tps 0 44u
+R1405 tps isn .02
+Rsw1 isn x {rs/3}
+R1415 x a .01
+Rsw2 a p2 {2*rs/3}
+Rload p2 0 15
+Vshort short_ctl 0 PWL(0 0 5m 0 5.01m 1 6m 1 6.01m 0 8m 0)
+Sshort p2 0 short_ctl 0 SWfault
+.model SWfault SW(Ron=.02 Roff=1G Vt=.5 Vh=.05)
+Vaon aon 0 3.3
+R1943 p2 p2_raw 1meg
+R1944 aon p2_raw 100k
+* Settled equivalent of source-side and drain-side shunts with U1914 closed.
+R1945 p2_raw 0 {r_gain_lower}
+Bi_hi i_h 0 V={max(.02,min(3.1,.152+50*(V(x)-V(a))))}
+R1907 i_h adc_i 6.81k
+R1908 adc_i 0 2.94k
+* Independent bench port stimulus. Compare a short pulse with held command.
+Vdrive drive 0 PWL(0 0 1m 0 1.001m 3.3 1.006m 3.3 1.007m 0 3m 0 3.001m 3.3 8m 3.3)
+Sbucket aon cb_top drive 0 SWbucket
+.model SWbucket SW(Ron=.01 Roff=1G Vt=1.65 Vh=.05)
+R1532 cb_top cb_rc 270
+R1533 cb_rc 0 22k
+C1555 cb_rc 0 2.2u
+R1552 aon cb_ref 10k
+R1553 cb_ref 0 1.5k
+.tran .2u 8m
+.meas tran p2_cv FIND v(p2) AT=4m
+.meas tran p2_short FIND v(p2) AT=5.9m
+.meas tran p2_recover FIND v(p2) AT=7.8m
+.meas tran p2_peak MAX v(p2)
+.meas tran adc_v FIND v(p2_raw) AT=4m
+.meas tran adc_i FIND v(adc_i) AT=4m
+.meas tran cb_pulse MAX v(cb_rc) FROM=0 TO=2.9m
+.meas tran cb_ref FIND v(cb_ref) AT=3m
+.meas tran cb_trip WHEN v(cb_rc)=v(cb_ref) RISE=1
+.end
