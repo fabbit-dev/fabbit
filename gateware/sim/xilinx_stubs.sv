@@ -77,6 +77,7 @@ endmodule
 
 // IDDR (SAME_EDGE): Q1 — D на переднем фронте C, Q2 — D на заднем, оба выдаются с переднего.
 // Другие режимы DDR_CLK_EDGE не моделируются: для них UNISIM IDDR.v.
+`ifndef FABBIT_USE_UNISIM_IDDR
 module IDDR #(
     parameter string DDR_CLK_EDGE = "SAME_EDGE",
     parameter string SRTYPE = "SYNC",
@@ -100,3 +101,4 @@ module IDDR #(
     Q2 <= fall;
   end
 endmodule
+`endif

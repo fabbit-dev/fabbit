@@ -201,6 +201,49 @@ module tb_la_profile #(
     write_csr(32, 32'h4C47_0000);
     if (generator_enable) $fatal(1, "loopback disable");
     $display("ok   QSPI: loopback registers, keyed enable, static value, disable");
+    // Probe stimulus repeats each word for four 100 ns sample intervals. A
+    // rising edge with the wrong mask and a matching level without an edge
+    // must both leave the capture armed.
+    write_csr(16, 0);
+    write_csr(5, 12);
+    write_csr(6, 8);
+    write_csr(7, 32'(10*K-1));
+    write_csr(8, 32'h4000);
+    write_csr(9, 32'h4000);
+    write_csr(10, 1);
+    probe = 16'h1230;
+    write_csr(1, 32'h4C41_0001);
+    #1us;
+    probe = 16'h1231;
+    q_read(8'h31, 2, 4);
+    if (rword(0) != 1) $fatal(1, "probe triggered on edge with wrong mask");
+    probe = 16'h5231;
+    q_read(8'h31, 2, 4);
+    if (rword(0) != 1) $fatal(1, "probe triggered on matching level without edge");
+    probe = 16'h5230;
+    #400ns;
+    probe = 16'h5679;
+    #400ns;
+    probe = 16'hCDEF;
+    #1us;
+    q_read(8'h31, 2, 4);
+    if (rword(0) != 6) $fatal(1, "probe capture did not complete");
+    q_read(8'h31, 12, 24);
+    if (rword(0) != 12 || rword(1) != 4 || rword(3) != 32'(10*K-1) || rword(5) != 0)
+      $fatal(1, "probe snapshot metadata");
+    q_read(8'h34, 0, 26);
+    for (int i = 0; i < 12; i++) begin
+      logic [15:0] expected;
+      case (i / 4)
+        0: expected = 16'h5230;
+        1: expected = 16'h5679;
+        default: expected = 16'hCDEF;
+      endcase
+      if ({rbuf[2*i+1], rbuf[2*i]} !== expected)
+        $fatal(1, "probe sample %0d = %04x, expected %04x", i, {rbuf[2*i+1], rbuf[2*i]}, expected);
+    end
+    if ({rbuf[24], rbuf[25]} != 0) $fatal(1, "probe burst past end");
+    $display("ok   QSPI: masked probe edge, four pretrigger samples, eight post samples, LE16");
     $display("ВСЁ OK");
     $display("ALL LA OK");
     $finish;
